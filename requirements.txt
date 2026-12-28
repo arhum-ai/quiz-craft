@@ -1,0 +1,4 @@
+# Copies of these are already in vendor/, so nothing has to be installed to run the app.
+Flask>=3.1
+Werkzeug>=3.1
+pypdf>=6
