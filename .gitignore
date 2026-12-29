@@ -5,6 +5,8 @@ instance_demo/
 .venv/
 venv/
 *.db
+!database/demo_template.db
+database/backups/
 *.log
 .env
 .DS_Store
